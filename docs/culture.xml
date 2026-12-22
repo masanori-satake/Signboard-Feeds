@@ -5,54 +5,70 @@
 <link>https://www.wikidata.org/</link>
 <description>カルチャーの記念日と、いま話題の作品（出典：Wikidata、Wikimedia Pageviews、MADB、openBD）</description>
 <language>ja</language>
-<lastBuildDate>Tue, 22 Dec 2026 06:00:00 +0900</lastBuildDate>
+<lastBuildDate>Wed, 23 Dec 2026 06:00:00 +0900</lastBuildDate>
 <item>
-<title>映画『モアナと伝説の海』公開から10年</title>
-<link>https://www.wikidata.org/wiki/Q18647981</link>
-<description>2016年12月22日公開（Wikidata）</description>
+<title>いま話題『野田圭一』</title>
+<link>https://www.wikidata.org/wiki/Q4209284</link>
+<description>日本語版 Wikipedia の閲覧数 86,751 回（12月21日時点）、1週間前と比べて約59倍</description>
+<category>話題</category>
+<pubDate>Wed, 23 Dec 2026 06:00:00 +0900</pubDate>
+<guid isPermaLink="false">culture-trending-Q4209284-20261221</guid>
+</item>
+<item>
+<title>いま話題『東郷青児』</title>
+<link>https://www.wikidata.org/wiki/Q11528565</link>
+<description>日本語版 Wikipedia の閲覧数 60,387 回（12月21日時点）、1週間前と比べて約21倍</description>
+<category>話題</category>
+<pubDate>Wed, 23 Dec 2026 06:00:00 +0900</pubDate>
+<guid isPermaLink="false">culture-trending-Q11528565-20261221</guid>
+</item>
+<item>
+<title>映画『続・夕陽のガンマン』公開から60年</title>
+<link>https://www.wikidata.org/wiki/Q41483</link>
+<description>1966年12月23日公開（Wikidata）</description>
 <category>映画</category>
-<pubDate>Tue, 22 Dec 2026 06:00:00 +0900</pubDate>
-<guid isPermaLink="false">culture-Q18647981-2026</guid>
+<pubDate>Wed, 23 Dec 2026 06:00:00 +0900</pubDate>
+<guid isPermaLink="false">culture-Q41483-2026</guid>
 </item>
 <item>
-<title>映画『キャスト・アウェイ』公開から26年</title>
-<link>https://www.wikidata.org/wiki/Q213411</link>
-<description>2000年12月22日公開（Wikidata）</description>
+<title>映画『ブロークバック・マウンテン』公開から21年</title>
+<link>https://www.wikidata.org/wiki/Q160618</link>
+<description>2005年12月23日公開（Wikidata）</description>
 <category>映画</category>
-<pubDate>Tue, 22 Dec 2026 06:00:00 +0900</pubDate>
-<guid isPermaLink="false">culture-Q213411-2026</guid>
+<pubDate>Wed, 23 Dec 2026 06:00:00 +0900</pubDate>
+<guid isPermaLink="false">culture-Q160618-2026</guid>
 </item>
 <item>
-<title>ゲーム『ニード・フォー・スピード モスト・ウォンテッド』発売から21年</title>
-<link>https://www.wikidata.org/wiki/Q220365</link>
-<description>2005年12月22日発売（Wikidata）</description>
+<title>ゲーム『コール オブ デューティ モダン・ウォーフェア2』発売から17年</title>
+<link>https://www.wikidata.org/wiki/Q486351</link>
+<description>2009年12月23日発売（Wikidata）</description>
 <category>ゲーム</category>
-<pubDate>Tue, 22 Dec 2026 06:00:00 +0900</pubDate>
-<guid isPermaLink="false">culture-Q220365-2026</guid>
+<pubDate>Wed, 23 Dec 2026 06:00:00 +0900</pubDate>
+<guid isPermaLink="false">culture-Q486351-2026</guid>
 </item>
 <item>
-<title>ゲーム『クロノ・トリガー』発売から15年</title>
-<link>https://www.wikidata.org/wiki/Q761815</link>
-<description>2011年12月22日発売（Wikidata）</description>
+<title>ゲーム『ソニックアドベンチャー』発売から28年</title>
+<link>https://www.wikidata.org/wiki/Q1069059</link>
+<description>1998年12月23日発売（Wikidata）</description>
 <category>ゲーム</category>
-<pubDate>Tue, 22 Dec 2026 06:00:00 +0900</pubDate>
-<guid isPermaLink="false">culture-Q761815-2026</guid>
+<pubDate>Wed, 23 Dec 2026 06:00:00 +0900</pubDate>
+<guid isPermaLink="false">culture-Q1069059-2026</guid>
 </item>
 <item>
-<title>ベースハンター の誕生日</title>
-<link>https://www.wikidata.org/wiki/Q383541</link>
-<description>1984年12月22日生まれ。スウェーデンの歌手、音楽プロデューサー、DJ（Wikidata）</description>
+<title>フアン・ラモン・ヒメネス の誕生日</title>
+<link>https://www.wikidata.org/wiki/Q131318</link>
+<description>1881年12月23日生まれ。スペインの詩人（Wikidata）</description>
 <category>誕生日</category>
-<pubDate>Tue, 22 Dec 2026 06:00:00 +0900</pubDate>
-<guid isPermaLink="false">culture-Q383541-2026</guid>
+<pubDate>Wed, 23 Dec 2026 06:00:00 +0900</pubDate>
+<guid isPermaLink="false">culture-Q131318-2026</guid>
 </item>
 <item>
-<title>ジャコモ・プッチーニ の誕生日</title>
-<link>https://www.wikidata.org/wiki/Q7311</link>
-<description>1858年12月22日生まれ。イタリアのオペラ作曲家（Wikidata）</description>
+<title>ジュゼッペ・トマージ・ディ・ランペドゥーサ の誕生日</title>
+<link>https://www.wikidata.org/wiki/Q213482</link>
+<description>1896年12月23日生まれ。イタリアの作家 (1896-1957)（Wikidata）</description>
 <category>誕生日</category>
-<pubDate>Tue, 22 Dec 2026 06:00:00 +0900</pubDate>
-<guid isPermaLink="false">culture-Q7311-2026</guid>
+<pubDate>Wed, 23 Dec 2026 06:00:00 +0900</pubDate>
+<guid isPermaLink="false">culture-Q213482-2026</guid>
 </item>
 </channel>
 </rss>
