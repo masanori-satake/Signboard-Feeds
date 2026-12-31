@@ -5,62 +5,78 @@
 <link>https://www.wikidata.org/</link>
 <description>カルチャーの記念日と、いま話題の作品（出典：Wikidata、Wikimedia Pageviews、MADB、openBD）</description>
 <language>ja</language>
-<lastBuildDate>Thu, 31 Dec 2026 06:00:00 +0900</lastBuildDate>
+<lastBuildDate>Fri, 01 Jan 2027 06:00:00 +0900</lastBuildDate>
 <item>
-<title>いま話題『アベンジャーズ/エンドゲーム』</title>
-<link>https://www.wikidata.org/wiki/Q23781155</link>
-<description>日本語版 Wikipedia の閲覧数 52,561 回（12月29日時点）、1週間前と比べて約30倍</description>
+<title>いま話題『日本レコード大賞』</title>
+<link>https://www.wikidata.org/wiki/Q241257</link>
+<description>日本語版 Wikipedia の閲覧数 76,931 回（12月30日時点）、1週間前と比べて約57倍</description>
 <category>話題</category>
-<pubDate>Thu, 31 Dec 2026 06:00:00 +0900</pubDate>
-<guid isPermaLink="false">culture-trending-Q23781155-20261229</guid>
+<pubDate>Fri, 01 Jan 2027 06:00:00 +0900</pubDate>
+<guid isPermaLink="false">culture-trending-Q241257-20261230</guid>
 </item>
 <item>
-<title>映画『ダンス・ウィズ・ウルブズ』公開から36年</title>
-<link>https://www.wikidata.org/wiki/Q20456</link>
-<description>1990年12月31日公開（Wikidata）</description>
+<title>いま話題『EBiDAN』</title>
+<link>https://www.wikidata.org/wiki/Q11197470</link>
+<description>日本語版 Wikipedia の閲覧数 67,272 回（12月30日時点）、1週間前と比べて約7倍</description>
+<category>話題</category>
+<pubDate>Fri, 01 Jan 2027 06:00:00 +0900</pubDate>
+<guid isPermaLink="false">culture-trending-Q11197470-20261230</guid>
+</item>
+<item>
+<title>いま話題『佐藤めぐみ』</title>
+<link>https://www.wikidata.org/wiki/Q6809186</link>
+<description>日本語版 Wikipedia の閲覧数 124,094 回（12月30日時点）、1週間前と比べて約92倍</description>
+<category>話題</category>
+<pubDate>Fri, 01 Jan 2027 06:00:00 +0900</pubDate>
+<guid isPermaLink="false">culture-trending-Q6809186-20261230</guid>
+</item>
+<item>
+<title>映画『サイコ』公開から67年</title>
+<link>https://www.wikidata.org/wiki/Q163038</link>
+<description>1960年1月1日公開（Wikidata）</description>
 <category>映画</category>
-<pubDate>Thu, 31 Dec 2026 06:00:00 +0900</pubDate>
-<guid isPermaLink="false">culture-Q20456-2026</guid>
+<pubDate>Fri, 01 Jan 2027 06:00:00 +0900</pubDate>
+<guid isPermaLink="false">culture-Q163038-2027</guid>
 </item>
 <item>
-<title>映画『悪魔のいけにえ』公開から50年</title>
-<link>https://www.wikidata.org/wiki/Q886597</link>
-<description>1976年12月31日公開（Wikidata）</description>
+<title>映画『となりのトトロ』公開から39年</title>
+<link>https://www.wikidata.org/wiki/Q39571</link>
+<description>1988年1月1日公開（Wikidata）</description>
 <category>映画</category>
-<pubDate>Thu, 31 Dec 2026 06:00:00 +0900</pubDate>
-<guid isPermaLink="false">culture-Q886597-2026</guid>
+<pubDate>Fri, 01 Jan 2027 06:00:00 +0900</pubDate>
+<guid isPermaLink="false">culture-Q39571-2027</guid>
 </item>
 <item>
-<title>ゲーム『ディアブロ』発売から30年</title>
-<link>https://www.wikidata.org/wiki/Q220960</link>
-<description>1996年12月31日発売（Wikidata）</description>
+<title>ゲーム『テトリス』発売から42年</title>
+<link>https://www.wikidata.org/wiki/Q71910</link>
+<description>1985年1月1日発売（Wikidata）</description>
 <category>ゲーム</category>
-<pubDate>Thu, 31 Dec 2026 06:00:00 +0900</pubDate>
-<guid isPermaLink="false">culture-Q220960-2026</guid>
+<pubDate>Fri, 01 Jan 2027 06:00:00 +0900</pubDate>
+<guid isPermaLink="false">culture-Q71910-2027</guid>
 </item>
 <item>
-<title>ゲーム『ファンタジーオデッセイ・シルクロードオンライン』発売から22年</title>
-<link>https://www.wikidata.org/wiki/Q509269</link>
-<description>2004年12月31日発売（Wikidata）</description>
+<title>ゲーム『スーパーマリオブラザーズ』発売から42年</title>
+<link>https://www.wikidata.org/wiki/Q11168</link>
+<description>1985年1月1日発売（Wikidata）</description>
 <category>ゲーム</category>
-<pubDate>Thu, 31 Dec 2026 06:00:00 +0900</pubDate>
-<guid isPermaLink="false">culture-Q509269-2026</guid>
+<pubDate>Fri, 01 Jan 2027 06:00:00 +0900</pubDate>
+<guid isPermaLink="false">culture-Q11168-2027</guid>
 </item>
 <item>
-<title>アンリ・マティス の誕生日</title>
-<link>https://www.wikidata.org/wiki/Q5589</link>
-<description>1869年12月31日生まれ。フランスの画家 (1869-1954)（Wikidata）</description>
+<title>J・D・サリンジャー の誕生日</title>
+<link>https://www.wikidata.org/wiki/Q79904</link>
+<description>1919年1月1日生まれ。アメリカ合衆国の小説家 (1919-2010)（Wikidata）</description>
 <category>誕生日</category>
-<pubDate>Thu, 31 Dec 2026 06:00:00 +0900</pubDate>
-<guid isPermaLink="false">culture-Q5589-2026</guid>
+<pubDate>Fri, 01 Jan 2027 06:00:00 +0900</pubDate>
+<guid isPermaLink="false">culture-Q79904-2027</guid>
 </item>
 <item>
-<title>アンソニー・ホプキンス の誕生日</title>
-<link>https://www.wikidata.org/wiki/Q65932</link>
-<description>1937年12月31日生まれ。イギリスの俳優（Wikidata）</description>
+<title>E・M・フォースター の誕生日</title>
+<link>https://www.wikidata.org/wiki/Q189119</link>
+<description>1879年1月1日生まれ。イギリスの小説家 (1879-1970)（Wikidata）</description>
 <category>誕生日</category>
-<pubDate>Thu, 31 Dec 2026 06:00:00 +0900</pubDate>
-<guid isPermaLink="false">culture-Q65932-2026</guid>
+<pubDate>Fri, 01 Jan 2027 06:00:00 +0900</pubDate>
+<guid isPermaLink="false">culture-Q189119-2027</guid>
 </item>
 </channel>
 </rss>
